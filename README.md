@@ -49,7 +49,7 @@ Android avisa siempre que una aplicación no viene de una tienda. Descarga Yomir
 <details>
 <summary><b>¿Aquí está el código o hay capítulos para descargar?</b></summary>
 <br>
-No. Este repositorio es solo para las versiones de la aplicación: no contiene su código fuente, obras ni capítulos.
+No. Aquí solo están las versiones de la aplicación y, en la rama [`sources`](https://github.com/itsnicolasrl/yomira-releases/tree/sources), los paquetes firmados de las fuentes que la app descarga por su cuenta. No hay obras ni capítulos.
 </details>
 
 ---
